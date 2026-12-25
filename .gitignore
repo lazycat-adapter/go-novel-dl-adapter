@@ -1,0 +1,3 @@
+dist/
+*.lpk
+__pycache__/
