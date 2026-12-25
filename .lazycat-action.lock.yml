@@ -1,0 +1,26 @@
+version: 2
+source:
+    kind: git
+    version: 1.1.0
+    ref: refs/tags/v1.1.0
+    revision: 2da37c8e9e38bdbde0470ad0e3ecc8e9078b5b6d
+    tag: v1.1.0
+fingerprint: sha256:17cc293e945a911b2c491f78c3585560422d0d85254b49912bae1c2228bdcf6e
+status: packaged
+images:
+    - id: novel-dl
+      source_ref: docker.io/guohuiyuan/go-novel-dl:1.1.0@sha256:f357913f32b8455e96ed4b916387b6a0cf8a2fd64b94f3193bd8caa92ec6bdd6
+      source_digest: sha256:f357913f32b8455e96ed4b916387b6a0cf8a2fd64b94f3193bd8caa92ec6bdd6
+      runtime_ref: registry.lazycat.cloud/peter/guohuiyuan/go-novel-dl:7a1e06e7802ca80c
+application:
+    package: cloud.lazycat.app.go-novel-dl
+    version: 1.1.1
+    lpk_sha256: e5b2562e867348e209298f62e2089f4d12627e5d3efb935dab47750f7208f1c3
+    changelog: |-
+        Upstream 1.1.1
+        ## Changelog
+        * d4a57274ed325b0bb1683de927b784f3f2fae902 功能：增强阅读器目录功能，支持章节倒序显示并优化章节加载逻辑
+        * 2da37c8e9e38bdbde0470ad0e3ecc8e9078b5b6d 功能：更新版本号至 1.1.0
+        * 9f8206fd0798b3f56f681b775d47bfbb88e21c52 功能：重构章节加载逻辑，优化 biquge345 章节内容清理和缓存处理
+        * 2bc8851c4c57dc17a55118c1cdae3d2ad342d79a 新增超大搜索窗口相关测试，优化任务持久化能力
+packaged_at: 2026-12-25T19:58:36.772487935Z
